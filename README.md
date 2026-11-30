@@ -24,12 +24,4 @@
 <br>
 
 ---
-
-##  Objetivos
-
-🔥 Conseguir uma oportunidade como desenvolvedor júnior  
-📚 Evoluir constantemente minhas habilidades técnicas  
-🚀 Construir projetos reais que gerem impacto  
-
----
  Obrigado por visitar meu perfil!
