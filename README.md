@@ -9,6 +9,7 @@
 💻 Estudando Python, Java, HTML, CSS  
 🚀 Focado em crescer na área de tecnologia  
 📧 Email para contato: pedrohoffmann.work@gmail.com 
+
 Estudante de Desenvolvimento de Sistemas construindo carreira em TI, com interesse inicial em suporte e conhecimentos em programação e banco de dados.
 
 ---
